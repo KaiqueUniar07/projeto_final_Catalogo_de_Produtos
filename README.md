@@ -1,3 +1,10 @@
+
+RA: 04722-083 Gerônimo Van-Dick Rizzo Bortolozzo
+
+RA: 04722-070 Rafael Rogério Mariano Eduardo
+
+RA: 04722-039 Kaique Rapatoni Santana
+
 # Catálogo de Produtos - React Native (Expo)
 Aplicativo mobile desenvolvido em React Native com Expo, que consome dados da Fake Store API para exibir um catálogo de produtos com nome, imagem, preço e detalhes.
 
